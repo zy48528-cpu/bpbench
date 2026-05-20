@@ -1,0 +1,16 @@
+[project]
+name = "bpbench"
+version = "0.1.0"
+description = "ECG+PPG public-dataset blood pressure benchmark"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "scipy",
+  "pyyaml",
+  "pydantic",
+  "pytest",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
